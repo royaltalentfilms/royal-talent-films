@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book a Session - Royal Talent Films</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        :root { --bg-color: #0a0a0a; --text-light: #ffffff; --gold-accent: #d4af37; }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Montserrat', sans-serif; background-color: var(--bg-color); color: var(--text-light); line-height: 1.6; }
+        h1, h2 { font-family: 'Playfair Display', serif; }
+        a { text-decoration: none; color: var(--text-light); transition: 0.3s; }
+        a:hover { color: var(--gold-accent); }
+
+        /* Header */
+        header { padding: 20px 50px; background: #050505; border-bottom: 1px solid rgba(212, 175, 55, 0.2); display: flex; justify-content: space-between; align-items: center; }
+        .logo { font-size: 1.5rem; color: var(--gold-accent); letter-spacing: 2px; font-weight: 700; }
+        .back-btn { border: 1px solid var(--gold-accent); padding: 10px 20px; color: var(--gold-accent); text-transform: uppercase; font-size: 0.8rem; }
+        .back-btn:hover { background: var(--gold-accent); color: var(--bg-color); }
+
+        /* Page Title */
+        .page-header { text-align: center; padding: 60px 20px 20px; }
+        .page-header h1 { font-size: 3rem; color: var(--gold-accent); margin-bottom: 10px; }
+        .page-header p { font-size: 1.1rem; font-weight: 300; letter-spacing: 1px; }
+
+        /* Form Styling */
+        section { padding: 50px 10%; text-align: center; }
+        form { max-width: 600px; margin: 0 auto; display: flex; flex-direction: column; gap: 20px; }
+        input, select, textarea { width: 100%; padding: 15px; background: #111; border: 1px solid #333; color: var(--text-light); font-family: 'Montserrat', sans-serif; }
+        input:focus, textarea:focus { border-color: var(--gold-accent); outline: none; }
+        .btn-primary { padding: 15px 30px; border: 1px solid var(--gold-accent); background: var(--gold-accent); color: var(--bg-color); text-transform: uppercase; letter-spacing: 1px; cursor: pointer; transition: 0.4s ease; font-weight: 600; }
+        .btn-primary:hover { background: transparent; color: var(--gold-accent); }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">ROYAL TALENT FILMS</div>
+        <a href="index.html" class="back-btn">← Back to Home</a>
+    </header>
+
+    <div class="page-header">
+        <h1>Book Your Shoot</h1>
+        <p>Let's create something timeless together.</p>
+    </div>
+
+    <section id="contact">
+        <form action="https://api.web3forms.com/submit" method="POST">
+            <input type="hidden" name="access_key" value="b565ddf0-7a0c-4cf2-9926-7235a0ef5a23">
+            <input type="hidden" name="subject" value="New Booking Request - Royal Talent Films!">
+            <input type="hidden" name="from_name" value="Royal Talent Films Website">
+            
+            <input type="text" name="Client Name" placeholder="Full Name" required>
+            <input type="email" name="Email" placeholder="Email Address" required>
+            <input type="tel" name="Phone" placeholder="Phone Number" required>
+            
+            <select name="Service Requested" required>
+                <option value="" disabled selected>Select a Service</option>
+                <option value="Wedding Coverage">Wedding Coverage</option>
+                <option value="Event Coverage">Event Coverage</option>
+                <option value="Studio/Outdoor Portrait">Studio/Outdoor Portrait</option>
+                <option value="Music Video/Commercial">Music Video/Commercial</option>
+                <option value="Drone/Real Estate">Drone & Real Estate Videography</option>
+            </select>
+            
+            <input type="date" name="Event Date" required>
+            <textarea name="Message" rows="5" placeholder="Tell us about your vision..." required></textarea>
+            
+            <button type="submit" class="btn-primary">Send Request</button>
+        </form>
+    </section>
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+    <section id="cinematic-reel" style="padding: 0; background: #000; position: relative;">
+        <div style="position: relative; width: 100%; height: 70vh; overflow: hidden; display: flex; justify-content: center; align-items: center;">
+            
+            <video src="videos/cinematic-clip.mp4" autoplay loop muted playsinline style="position: absolute; width: 100%; height: 100%; object-fit: cover; opacity: 0.5;"></video>
+            
+            <div style="position: relative; z-index: 1; text-align: center; padding: 0 20px;">
+                <h2 style="font-size: 3.5rem; color: var(--gold-accent); letter-spacing: 4px; font-family: 'Playfair Display', serif; text-transform: uppercase;">Cinematic Excellence</h2>
+                <p style="font-size: 1.2rem; margin-top: 15px; font-weight: 300; letter-spacing: 2px; color: #fff;">Every Frame Tells a Story.</p>
+                <a href="booking.html" class="btn btn-primary" style="margin-top: 40px; display: inline-block;">Book Your Shoot</a>
+            </div>
+        </div>
+    </section>
+
+
