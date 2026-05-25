@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Royal Talent Films - Capturing Moments, Creating Timeless Stories. Premium photography and videography services.">
+    <title>Royal Talent Films</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        /* Core Variables & Reset */
+        :root {
+            --bg-color: #0a0a0a;
+            --text-light: #ffffff;
+            --gold-accent: #d4af37;
+            --dark-overlay: rgba(0, 0, 0, 0.6);
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-light);
+            line-height: 1.6;
+        }
+        h1, h2, h3 { font-family: 'Playfair Display', serif; font-weight: 700; }
+        a { text-decoration: none; color: var(--text-light); transition: 0.3s; }
+        a:hover { color: var(--gold-accent); }
+
+        /* Navigation */
+        header {
+            position: fixed;
+            width: 100%;
+            padding: 20px 50px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: rgba(10, 10, 10, 0.9);
+            z-index: 1000;
+            border-bottom: 1px solid rgba(212, 175, 55, 0.2);
+        }
+        .logo { font-size: 1.5rem; color: var(--gold-accent); letter-spacing: 2px; }
+        nav ul { display: flex; list-style: none; gap: 30px; }
+        nav ul li a { font-size: 0.9rem; text-transform: uppercase; letter-spacing: 1px; }
+
+        /* Hero Section */
+        .hero {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+            background: linear-gradient(var(--dark-overlay), var(--dark-overlay)), url('https://images.unsplash.com/photo-1516035069371-29a1b244cc32?q=80&w=2000&auto=format&fit=crop') center/cover;
+        }
+        .hero h1 { font-size: 4rem; margin-bottom: 10px; color: var(--text-light); text-transform: uppercase; letter-spacing: 4px; }
+        .hero p { font-size: 1.2rem; margin-bottom: 30px; font-weight: 300; letter-spacing: 2px; }
+        
+        /* Buttons */
+        .btn {
+            padding: 15px 30px;
+            border: 1px solid var(--gold-accent);
+            background: transparent;
+            color: var(--gold-accent);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            cursor: pointer;
+            transition: 0.4s ease;
+            margin: 0 10px;
+        }
+        .btn:hover, .btn-primary { background: var(--gold-accent); color: var(--bg-color); }
+        .btn-primary:hover { background: transparent; color: var(--gold-accent); }
+        .btn-whatsapp { background: #25D366; border-color: #25D366; color: #fff; }
+
+        /* Sections General */
+        section { padding: 100px 10%; text-align: center; }
+        .section-title { font-size: 2.5rem; color: var(--gold-accent); margin-bottom: 40px; }
+
+        /* Portfolio Grid */
+        .portfolio-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+        .portfolio-item {
+            position: relative;
+            overflow: hidden;
+            height: 300px;
+            background: #1a1a1a;
+            cursor: pointer;
+        }
+        .portfolio-item img {
+            width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s ease;
+        }
+        .portfolio-item:hover img { transform: scale(1.1); }
+        .portfolio-overlay {
+            position: absolute; top: 0; left: 0; width: 100%; height: 100%;
+            background: rgba(212, 175, 55, 0.7);
+            display: flex; justify-content: center; align-items: center;
+            opacity: 0; transition: 0.5s ease;
+        }
+        .portfolio-item:hover .portfolio-overlay { opacity: 1; }
+        .portfolio-overlay h3 { color: var(--bg-color); font-size: 1.5rem; }
+
+        /* Form Styling */
+        form { max-width: 600px; margin: 0 auto; display: flex; flex-direction: column; gap: 20px; }
+        input, select, textarea {
+            width: 100%; padding: 15px;
+            background: #111; border: 1px solid #333;
+            color: var(--text-light); font-family: 'Montserrat', sans-serif;
+        }
+        input:focus, textarea:focus { border-color: var(--gold-accent); outline: none; }
+
+        /* Footer */
+        footer {
+            background: #050505; padding: 50px 10%; text-align: center;
+            border-top: 1px solid #222;
+        }
+        .socials { margin: 20px 0; }
+        .socials a { margin: 0 10px; font-size: 1.2rem; }
+
+        @media(max-width: 768px) {
+            nav ul { display: none; /* Add mobile menu JS later */ }
+            .hero h1 { font-size: 2.5rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">ROYAL TALENT FILMS</div>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+				<li><a href="index.html#blog">Blog</a></li>
+                <li><a href="portfolio.html">Portfolio</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="booking.html">Bookings</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <h1>Royal Talent Films</h1>
+        <p>Capturing Moments, Creating Timeless Stories</p>
+        <div>
+            <a href="portfolio.html" class="btn btn-primary">View Portfolio</a>
+            <a href="booking.html" class="btn">Book a Session</a>
+        </div>
+    </section>
+
+    <section id="classic-design" style="background: #111; padding: 100px 10%; display: flex; align-items: center; gap: 50px; flex-wrap: wrap;">
+        <div style="flex: 1; min-width: 300px;">
+            <img src="C:\Users\ronal\Desktop\websites folder\images\IMG_3834.jpg"alt="Classic Editorial Style" style="width: 100%; border: 1px solid var(--gold-accent); padding: 15px; background: #000;">
+        </div>
+        <div style="flex: 1; min-width: 300px; text-align: left;">
+            <h2 style="font-size: 2.5rem; color: var(--gold-accent); margin-bottom: 20px; font-family: 'Playfair Display', serif;">A Timeless Approach</h2>
+            <p style="font-size: 1.1rem; color: #ccc; margin-bottom: 20px; font-weight: 300; line-height: 1.8;">We believe in capturing moments that never go out of style. Our classic editorial approach blends natural light, candid emotions, and cinematic composition to create imagery that belongs in a magazine.</p>
+            <p style="font-size: 1.1rem; color: #ccc; margin-bottom: 30px; font-weight: 300; line-height: 1.8;">Whether on a grand stage or in a quiet, intimate setting, Royal Talent Films delivers a premium visual experience.</p>
+        </div>
+    </section>
+
+    <section id="blog" style="padding: 100px 10%; background: #0a0a0a; text-align: center;">
+        <h2 style="font-size: 2.5rem; color: var(--gold-accent); margin-bottom: 50px; font-family: 'Playfair Display', serif;">Behind the Lens</h2>
+        
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px;">
+            
+            <div style="background: #151515; border: 1px solid #222; border-radius: 5px; overflow: hidden; text-align: left; transition: transform 0.3s ease;">
+                <img src="C:\Users\ronal\Desktop\websites folder\images\ED4A0048.jpg" alt="Luxury Wedding" style="width: 100%; height: 250px; object-fit: cover;">
+                <div style="padding: 30px;">
+                    <p style="font-size: 0.8rem; color: var(--gold-accent); text-transform: uppercase; margin-bottom: 10px; letter-spacing: 1px;">Weddings • May 2026</p>
+                    <h3 style="font-size: 1.5rem; margin-bottom: 15px; color: #fff;">A Cinematic Celebration</h3>
+                    <p style="color: #aaa; margin-bottom: 20px; font-size: 0.95rem; line-height: 1.6;">Step inside one of the most elegant wedding celebrations we've had the honor of capturing this season...</p>
+                    <a href="#" style="color: var(--gold-accent); font-weight: 600; text-transform: uppercase; font-size: 0.85rem; letter-spacing: 1px; border-bottom: 1px solid var(--gold-accent); padding-bottom: 3px;">Read Story</a>
+                </div>
+            </div>
+
+            <div style="background: #151515; border: 1px solid #222; border-radius: 5px; overflow: hidden; text-align: left; transition: transform 0.3s ease;">
+                <img src="C:\Users\ronal\Desktop\websites folder\images\Screenshot (56).png" alt="Music Video Shoot" style="width: 100%; height: 250px; object-fit: cover;">
+                <div style="padding: 30px;">
+                    <p style="font-size: 0.8rem; color: var(--gold-accent); text-transform: uppercase; margin-bottom: 10px; letter-spacing: 1px;">Behind The Scenes</p>
+                    <h3 style="font-size: 1.5rem; margin-bottom: 15px; color: #fff;">Mastering Cinematic Light</h3>
+                    <p style="color: #aaa; margin-bottom: 20px; font-size: 0.95rem; line-height: 1.6;">Discover how we set up our equipment to achieve that moody, high-end look for commercial video productions...</p>
+                    <a href="#" style="color: var(--gold-accent); font-weight: 600; text-transform: uppercase; font-size: 0.85rem; letter-spacing: 1px; border-bottom: 1px solid var(--gold-accent); padding-bottom: 3px;">Read Story</a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+   
+
+    <section id="services">
+        <h2 class="section-title">Premium Services</h2>
+        <p style="max-width: 800px; margin: 0 auto 40px; font-weight: 300;">We offer bespoke photography and videography services tailored to your unique story. From intimate portraits to grand commercial shoots, we bring a cinematic touch to every frame.</p>
+        <ul style="list-style: none; font-size: 1.2rem; line-height: 2; margin-bottom: 40px;">
+            <li>✨ Wedding Photography & Videography</li>
+            <li>✨ High-End Event Coverage</li>
+            <li>✨ Studio & Outdoor Portraits</li>
+            <li>✨ Commercial & Music Video Production</li>
+        </ul>
+        <a href="#contact" class="btn btn-primary">Request a Quote</a>
+    </section>
+
+    <section id="cinematic-reel" style="padding: 0; background: #000; position: relative;">
+        <div style="position: relative; width: 100%; height: 70vh; overflow: hidden; display: flex; justify-content: center; align-items: center;">
+            
+            <video src="M:\my project\TRAILER 1ST CUT.mp4" autoplay loop muted playsinline style="position: absolute; width: 100%; height: 100%; object-fit: cover; opacity: 0.5;"></video>
+            
+            <div style="position: relative; z-index: 1; text-align: center; padding: 0 20px;">
+                <h2 style="font-size: 3.5rem; color: var(--gold-accent); letter-spacing: 4px; font-family: 'Playfair Display', serif; text-transform: uppercase;">Cinematic Excellence</h2>
+                <p style="font-size: 1.2rem; margin-top: 15px; font-weight: 300; letter-spacing: 2px; color: #fff;">Every Frame Tells a Story.</p>
+                <a href="booking.html" class="btn btn-primary" style="margin-top: 40px; display: inline-block;">Book Your Shoot</a>
+            </div>
+        </div>
+    </section>
+
+
+
+
+    <footer>
+        <div class="logo" style="margin-bottom: 20px;">ROYAL TALENT FILMS</div>
+        <p>Email: royaltalentfilms96@gmail.com</p>
+        <p>Phone: +263 78 202 9561 / +264 77 923 2535</p>
+       <div class="socials">
+    <a href="https://www.instagram.com/Tyno_23" target="_blank">Instagram: @Tyno_23</a> | 
+    <a href="https://www.facebook.com/share/18b9ii6F2B/" target="_blank">Facebook: @Tyno nyamowa </a> | 
+    <a href="https://www.tiktok.com/@royaltalentfilms" target="_blank">TikTok: @royaltalentfilms</a>
+</div>
+
+        <p style="margin-top: 30px; font-size: 0.8rem; color: #666;">&copy; 2026 Royal Talent Films. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>

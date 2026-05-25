@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services - Royal Talent Films</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        :root { --bg-color: #0a0a0a; --text-light: #ffffff; --gold-accent: #d4af37; }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Montserrat', sans-serif; background-color: var(--bg-color); color: var(--text-light); line-height: 1.6; }
+        h1, h2, h3 { font-family: 'Playfair Display', serif; }
+        a { text-decoration: none; color: var(--text-light); transition: 0.3s; }
+        a:hover { color: var(--gold-accent); }
+
+        /* Header */
+        header { padding: 20px 50px; background: #050505; border-bottom: 1px solid rgba(212, 175, 55, 0.2); display: flex; justify-content: space-between; align-items: center; }
+        .logo { font-size: 1.5rem; color: var(--gold-accent); letter-spacing: 2px; font-weight: 700; }
+        .back-btn { border: 1px solid var(--gold-accent); padding: 10px 20px; color: var(--gold-accent); text-transform: uppercase; font-size: 0.8rem; }
+        .back-btn:hover { background: var(--gold-accent); color: var(--bg-color); }
+
+        /* Page Title */
+        .page-header { text-align: center; padding: 60px 20px; }
+        .page-header h1 { font-size: 3rem; color: var(--gold-accent); margin-bottom: 10px; }
+        .page-header p { font-size: 1.1rem; font-weight: 300; letter-spacing: 1px; }
+
+        /* Service Cards Layout */
+        .services-container { max-width: 1000px; margin: 0 auto; padding: 0 20px 100px; display: flex; flex-direction: column; gap: 60px; }
+        .service-card { display: flex; gap: 40px; align-items: center; background: #111; padding: 20px; border-radius: 10px; border: 1px solid #222; }
+        
+        /* Alternating layout for a premium feel */
+        .service-card:nth-child(even) { flex-direction: row-reverse; }
+        
+        .service-image { flex: 1; min-width: 300px; height: 350px; overflow: hidden; border-radius: 5px; }
+        .service-image img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s ease; }
+        .service-image:hover img { transform: scale(1.05); }
+        
+        .service-info { flex: 1; padding: 20px; }
+        .service-info h2 { font-size: 2rem; color: var(--gold-accent); margin-bottom: 15px; }
+        .service-info p { margin-bottom: 20px; color: #ccc; }
+        .book-btn { display: inline-block; padding: 10px 25px; background: var(--gold-accent); color: var(--bg-color); text-transform: uppercase; font-size: 0.9rem; font-weight: 600; border-radius: 3px; }
+        .book-btn:hover { background: #b8962e; color: #fff; }
+
+        /* Mobile Responsiveness */
+        @media(max-width: 768px) {
+            .service-card, .service-card:nth-child(even) { flex-direction: column; text-align: center; }
+            .service-image { height: 250px; width: 100%; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">ROYAL TALENT FILMS</div>
+        <a href="index.html" class="back-btn">← Back to Home</a>
+    </header>
+
+    <div class="page-header">
+        <h1>Our Services</h1>
+        <p>Bespoke photography and cinematic videography for every occasion.</p>
+    </div>
+
+    <div class="services-container">
+        
+        <!-- Service 1 -->
+        <div class="service-card">
+            <div class="service-image">
+                <img src="C:\Users\ronal\Pictures\oo.jpg" alt="Wedding Photography">
+            </div>
+            <div class="service-info">
+                <h2>Weddings</h2>
+                <p>Your special day captured with elegance. We document every fleeting moment, from the quiet preparations to the grand celebration, delivering a timeless cinematic story of your love.</p>
+                <a href="index.html#contact" class="book-btn">Book Now</a>
+            </div>
+        </div>
+
+        <!-- Service 2 -->
+        <div class="service-card">
+            <div class="service-image">
+                <img src="C:\Users\ronal\Pictures\the future pics\IMG_4691.jpg" alt="Event Coverage">
+            </div>
+            <div class="service-info">
+                <h2>High-End Events</h2>
+                <p>Professional coverage for corporate gatherings, gala dinners, and private parties. We provide crisp, high-resolution imagery and highlight reels that perfectly showcase the energy of your event.</p>
+                <a href="index.html#contact" class="book-btn">Book Now</a>
+            </div>
+        </div>
+
+        <!-- Service 3 -->
+        <div class="service-card">
+            <div class="service-image">
+                <img src="C:\Users\ronal\Desktop\New folder\HM8A1643.jpg" alt="Studio Portraits">
+            </div>
+            <div class="service-info">
+                <h2>Portraits & Lifestyle</h2>
+                <p>Whether in our controlled studio environment or an outdoor location, we craft stunning portraits that highlight your authentic self. Perfect for personal branding, modeling portfolios, or family milestones.</p>
+                <a href="index.html#contact" class="book-btn">Book Now</a>
+            </div>
+        </div>
+
+        <!-- Service 4 -->
+        <div class="service-card">
+            <div class="service-image">
+                <img src="C:\Users\ronal\Pictures\IMG_3436.jpg" alt="Music Videos"style="width: 100%; 400px; height: 500px; object-fit: cover; border: 3px solid var(--gold-accent); border-radius; 10px;">
+            </div>
+            <div class="service-info">
+                <h2>Commercial & Music Videos</h2>
+                <p>Elevate your brand or music with our premium production services. We offer complete visual storytelling, from creative direction and lighting to advanced post-production editing.</p>
+                <a href="index.html#contact" class="book-btn">Book Now</a>
+            </div>
+        </div>
+
+    </div>
+
+</body>
+</html>
+
